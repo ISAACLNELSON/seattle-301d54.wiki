@@ -1,0 +1,2 @@
+# Heroku
+heroku is a hosting service that uses git. You can host your existing git projects with heroku for free even! the free 'dyno' (as they call it) is interesting, it allows you around 500 hours of uptime a month, however after it has not had traffic for 40 minutes it will go to sleep. Your page will wake up when you navigate to it, although it will take a couple minutes to boot back up. As a result this function will save you precious free hosting hours, but might take a while to start things up if it has been inactive for a while.
