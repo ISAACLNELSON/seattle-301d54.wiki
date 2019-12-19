@@ -1,0 +1,2 @@
+# Database normalization
+ database normalization is the organization of your database into tables with related data. One table should be about one specific topic.  By limiting each table to a specific purpose you reduce repeating data within your database. This will also help make queries simpler, for example, say you want to get everything from table where name='Isaac', that's fine, and you would probably expect to get a lot of related data about 'Isaac', but if your table is serving multiple purposes you may have a lot of unrelated data tagged on to each query.
